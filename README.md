@@ -1,16 +1,17 @@
-## Hi there 👋
 
-<!--
-**anki-77/anki-77** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 Hi, I'm ANKITA!
 
-Here are some ideas to get you started:
+### 💻 B.Tech CSE Student | 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm passionate about technology, programming, and solving problems through code. Currently exploring the world of Computer Science, learning new skills, and building projects along the way.
+
+### 🚀 What I'm Up To
+- 🌱 Learning programming and software development.
+- 💡 Improving my problem-solving skills.
+- 🛠️ Building projects and exploring new technologies.
+- 🎯 Striving to become a better developer every day.
+
+### 🧰 Tech Stack
+`C` `Git` `GitHub` `VS Code` 'Python'
+
+⭐ *Learn. Build. Improve. Repeat.*
